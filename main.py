@@ -1,5 +1,5 @@
 nos = "3.0.0"
-Token = "DDECCF0TKJTXYSNQBUXVFXCOLKHPKGAFHWVTLYAWUQYWTBWXYIOAFLCEJHKMRPMT"
+Token = ""
 
 
 import asyncio, aiohttp
